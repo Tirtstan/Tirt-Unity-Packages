@@ -1,7 +1,14 @@
 # Tirt Unity Packages
 
-Private Unity 6.7+ UPM monorepo for reusable game-dev utility packages. Install individual packages via Git `?path=/Packages/<package-name>`.
+Private Unity 6.7+ UPM monorepo for reusable internal game-dev utility packages. Install individual packages via Git `?path=/Packages/<package-name>`.
 
-## Packages
+## Planned Packages
 
-- **`com.tirt.uitoolkit-mvvm`** (`Packages/com.tirt.uitoolkit-mvvm`): Minimal Unity 6.7+ UI Toolkit Runtime Data Binding helpers (`BindableViewModel`, `PanelViewPresenter<T>`, `UssClassBinding`, type-safe `OptionList<T>` + `OptionList.NumericRange`) plus the `uitoolkit-mvvm` agent skill under `Skills~/`.
+- `com.tirt.graph-trackpad` — Editor GraphView trackpad pan support
+- `com.tirt.audio` — Audio mixer routing & playback utilities
+- `com.tirt.screenshake` — Camera / impulse feedback utilities
+- `com.tirt.core` — Shared runtime helpers & utilities
+- `com.tirt.hierarchy-tools` — Editor hierarchy enhancements
+- `com.tirt.debug-panel` — Runtime debug tooling
+
+*(Public UI/Input packages live in their own repositories: [Sentinal](https://github.com/Tirtstan/Sentinal), [Input-Hints](https://github.com/Tirtstan/Input-Hints), and [UIToolkit-MVVM](https://github.com/Tirtstan/UIToolkit-MVVM).)*
