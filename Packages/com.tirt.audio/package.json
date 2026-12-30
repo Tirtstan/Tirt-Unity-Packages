@@ -1,14 +1,17 @@
 {
   "name": "com.tirt.audio",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "Tirt Audio",
-  "description": "Composable Unity 6.7+ audio system: AudioResource-native SoundCueSO (with voice limits and retrigger cooldowns), single-loop AudioPoolService keyed by AudioMixerGroup, DSP-scheduled MusicDirector with bar-quantized transitions and beat events, and linear-to-dB AudioMixerSettings.",
+  "description": "Unity 6.7+ audio toolkit with AudioResource sound cues (voice caps & cooldowns), pooled AudioSources grouped by AudioMixerGroup, beat-synced DSP music transitions, unscaled-time crossfades, and linear-to-dB mixer helpers.",
   "unity": "6000.7",
+  "documentationUrl": "https://github.com/Tirtstan/Tirt-Unity-Packages/blob/main/Packages/com.tirt.audio/README.md",
+  "licensesUrl": "https://github.com/Tirtstan/Tirt-Unity-Packages/blob/main/LICENSE.md",
+  "keywords": ["audio", "sfx", "music", "pooling", "audio-mixer", "dsp"],
   "author": {
     "name": "Tirt",
     "url": "https://github.com/Tirtstan"
   },
   "dependencies": {
-    "com.tirt.core": "1.0.0"
+    "com.tirt.core": "1.0.1"
   }
 }

@@ -1,15 +1,18 @@
 {
   "name": "com.tirt.unity-agent-kit",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "Tirt Unity Agent Kit",
-  "description": "Reusable runtime performance capture, mechanical project contract validation, prefab/scene auditing, and JSON helpers for AI-assisted Unity 6.7 development.",
+  "description": "Automated performance capture reports, project contract validation, and prefab/scene auditing tools designed for repeatable testing and AI-assisted Unity 6.7 workflows.",
   "unity": "6000.7",
+  "documentationUrl": "https://github.com/Tirtstan/Tirt-Unity-Packages/blob/main/Packages/com.tirt.unity-agent-kit/README.md",
+  "licensesUrl": "https://github.com/Tirtstan/Tirt-Unity-Packages/blob/main/LICENSE.md",
+  "keywords": ["profiling", "performance", "validation", "audit", "automation", "testing"],
   "author": {
     "name": "Tirt",
     "url": "https://github.com/Tirtstan"
   },
   "dependencies": {
-    "com.tirt.core": "1.0.0",
+    "com.tirt.core": "1.0.1",
     "com.unity.nuget.newtonsoft-json": "3.2.1"
   }
 }

@@ -11,7 +11,11 @@ namespace Tirt.UserReporting
 
         public static string PreviousSessionLog(string reportId) => $"{reportId}_previous_session_log.txt";
 
-        public static string CombatCapture(string reportId) => $"{reportId}_combat_capture.json.gz";
+        public static string CustomAttachment(string reportId, string fileSuffix)
+        {
+            string suffix = string.IsNullOrWhiteSpace(fileSuffix) ? "attachment.bin" : fileSuffix.Trim().TrimStart('_');
+            return $"{reportId}_{suffix}";
+        }
 
         public static string Payload(string reportId) => $"{reportId}_payload.json";
     }

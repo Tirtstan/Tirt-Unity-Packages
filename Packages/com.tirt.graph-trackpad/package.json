@@ -1,9 +1,12 @@
 {
   "name": "com.tirt.graph-trackpad",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "Tirt Graph Trackpad",
-  "description": "Natural trackpad two-finger panning, native macOS pinch-to-zoom (consuming magnify events over GraphView so tabs never maximize), and Cmd/Ctrl+scroll zoom for Shader Graph and GraphView windows.",
+  "description": "Smooth two-finger trackpad panning and native macOS pinch-to-zoom for Shader Graph, VFX Graph, and other GraphView editor windows without accidentally maximizing tabs.",
   "unity": "6000.7",
+  "documentationUrl": "https://github.com/Tirtstan/Tirt-Unity-Packages/blob/main/Packages/com.tirt.graph-trackpad/README.md",
+  "licensesUrl": "https://github.com/Tirtstan/Tirt-Unity-Packages/blob/main/LICENSE.md",
+  "keywords": ["editor", "trackpad", "macos", "shader-graph", "vfx-graph", "graphview"],
   "author": {
     "name": "Tirt",
     "url": "https://github.com/Tirtstan"

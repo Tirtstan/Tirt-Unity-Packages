@@ -1,9 +1,12 @@
 {
   "name": "com.tirt.haptics",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "Tirt Haptics",
-  "description": "Priority-ducking dual-motor controller haptics mixer, authored curve profiles (IHapticProfile / HapticProfileAsset), multi-player route manager, and Unity Input System dual-motor rumble output.",
+  "description": "Controller rumble mixer with priority ducking, reusable curve assets, per-player routing, pause-time UI-only muting, and Unity Input System dual-motor gamepad output.",
   "unity": "6000.7",
+  "documentationUrl": "https://github.com/Tirtstan/Tirt-Unity-Packages/blob/main/Packages/com.tirt.haptics/README.md",
+  "licensesUrl": "https://github.com/Tirtstan/Tirt-Unity-Packages/blob/main/LICENSE.md",
+  "keywords": ["haptics", "rumble", "gamepad", "controller", "input-system", "game-feel"],
   "author": {
     "name": "Tirt",
     "url": "https://github.com/Tirtstan"

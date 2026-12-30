@@ -1,9 +1,12 @@
 {
   "name": "com.tirt.screenshake",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "Tirt Screen Shake",
-  "description": "Channel-based camera-shake mixer with local-combat ducking, overlap merging, crowd attenuation, ceiling/floor limiting, optional Cinemachine adapter, and optional Debug Panel drawer.",
+  "description": "Camera-shake mixer that keeps overlapping impacts readable instead of chaotic — with priority ducking, crowd scaling, ceiling limits, accessibility scaling, and optional Cinemachine 3 and Debug Panel bridges.",
   "unity": "6000.7",
+  "documentationUrl": "https://github.com/Tirtstan/Tirt-Unity-Packages/blob/main/Packages/com.tirt.screenshake/README.md",
+  "licensesUrl": "https://github.com/Tirtstan/Tirt-Unity-Packages/blob/main/LICENSE.md",
+  "keywords": ["camera", "screen-shake", "cinemachine", "game-feel", "accessibility"],
   "author": {
     "name": "Tirt",
     "url": "https://github.com/Tirtstan"

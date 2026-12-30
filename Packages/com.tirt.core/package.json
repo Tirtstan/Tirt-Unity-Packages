@@ -1,11 +1,17 @@
 {
   "name": "com.tirt.core",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "Tirt Core",
-  "description": "Lean Unity 6.7+ runtime foundation: lifecycle-safe singletons, seeded deterministic random streams, color/vector extensions, object spawner base, cross-platform file browser, launch arguments, Smart Strings text formatting, and version utilities.",
+  "description": "Lightweight Unity 6.7+ runtime utilities shared across Tirt packages: domain-reload-safe singletons, deterministic seeded RNG streams, scene references, object spawner base, launch arguments, Smart Strings plural formatting, and native file pickers.",
   "unity": "6000.7",
+  "documentationUrl": "https://github.com/Tirtstan/Tirt-Unity-Packages/blob/main/Packages/com.tirt.core/README.md",
+  "licensesUrl": "https://github.com/Tirtstan/Tirt-Unity-Packages/blob/main/LICENSE.md",
+  "keywords": ["core", "utilities", "singleton", "random", "smart-strings"],
   "author": {
     "name": "Tirt",
     "url": "https://github.com/Tirtstan"
+  },
+  "dependencies": {
+    "com.unity.modules.smartstrings": "1.0.0"
   }
 }

@@ -1,14 +1,17 @@
 {
   "name": "com.tirt.steampipe",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "Tirt SteamPipe & Build Utilities",
-  "description": "Editor-only SteamCMD/SteamPipe uploader, pre-upload DoNotShip/.ini sanitizer, VDF generator, Unity 6.7 Build Profile helpers, scoped version/code-variant stampers, Roslyn plugin restriction, and WebGL shader stripping.",
+  "description": "Editor-only Steam build publishing and release-pipeline utilities: SteamCMD uploads, automatic VDF generation, pre-upload DoNotShip cleanup, Build Profile helpers, scoped version stamping, and WebGL shader stripping.",
   "unity": "6000.7",
+  "documentationUrl": "https://github.com/Tirtstan/Tirt-Unity-Packages/blob/main/Packages/com.tirt.steampipe/README.md",
+  "licensesUrl": "https://github.com/Tirtstan/Tirt-Unity-Packages/blob/main/LICENSE.md",
+  "keywords": ["steam", "steampipe", "steamcmd", "build", "release", "editor"],
   "author": {
     "name": "Tirt",
     "url": "https://github.com/Tirtstan"
   },
   "dependencies": {
-    "com.tirt.core": "1.0.0"
+    "com.tirt.core": "1.0.1"
   }
 }

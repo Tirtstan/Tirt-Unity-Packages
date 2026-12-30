@@ -1,0 +1,17 @@
+{
+  "name": "com.tirt.input-layouts",
+  "version": "1.0.1",
+  "displayName": "Tirt Input Layouts",
+  "description": "Drop-in Unity Input System HID-to-Gamepad layouts for controllers Unity does not map natively on macOS (such as 8BitDo Ultimate 2C Wireless Bluetooth and virtual Xbox 360 HID bridges).",
+  "unity": "6000.7",
+  "documentationUrl": "https://github.com/Tirtstan/Tirt-Unity-Packages/blob/main/Packages/com.tirt.input-layouts/README.md",
+  "licensesUrl": "https://github.com/Tirtstan/Tirt-Unity-Packages/blob/main/LICENSE.md",
+  "keywords": ["input-system", "gamepad", "controller", "macos", "hid", "8bitdo"],
+  "author": {
+    "name": "Tirt",
+    "url": "https://github.com/Tirtstan"
+  },
+  "dependencies": {
+    "com.unity.inputsystem": "6.7.0"
+  }
+}

@@ -1,15 +1,18 @@
 {
   "name": "com.tirt.debug-panel",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "Tirt Debug Panel",
-  "description": "Zero-coupling Dear ImGui (UImGui) runtime debug panel with dynamic drawer registry, DPI-safe scaling, search, categories, hotkeys, and built-in Logs, Performance, and Scene Switcher drawers.",
+  "description": "In-game developer debug overlay built on Dear ImGui (UImGui) with searchable categorized tabs, HiDPI scaling, hotkeys, and built-in Console Logs, Performance Stats, and Scene Switcher tools.",
   "unity": "6000.7",
+  "documentationUrl": "https://github.com/Tirtstan/Tirt-Unity-Packages/blob/main/Packages/com.tirt.debug-panel/README.md",
+  "licensesUrl": "https://github.com/Tirtstan/Tirt-Unity-Packages/blob/main/LICENSE.md",
+  "keywords": ["debug", "imgui", "uimgui", "developer-tools", "console", "cheats"],
   "author": {
     "name": "Tirt",
     "url": "https://github.com/Tirtstan"
   },
   "dependencies": {
-    "com.tirt.core": "1.0.0",
+    "com.tirt.core": "1.0.1",
     "com.unity.inputsystem": "6.7.0"
   }
 }

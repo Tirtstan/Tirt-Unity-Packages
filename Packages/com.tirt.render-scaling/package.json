@@ -1,11 +1,17 @@
 {
   "name": "com.tirt.render-scaling",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "Tirt Render Scaling",
-  "description": "Unity 6.7+ URP upscaling service (MetalFX Spatial, DLSS 4, FSR 3, FSR 4, Bilinear) with cached hardware probing, Play Mode asset restoration, and reusable video display settings helpers.",
+  "description": "Unity 6.7+ URP upscaling manager (MetalFX Spatial, DLSS 4, FSR 3, FSR 4, Bilinear) with safe one-time hardware detection, automatic Editor asset restoration after Play Mode, and display/resolution helpers.",
   "unity": "6000.7",
+  "documentationUrl": "https://github.com/Tirtstan/Tirt-Unity-Packages/blob/main/Packages/com.tirt.render-scaling/README.md",
+  "licensesUrl": "https://github.com/Tirtstan/Tirt-Unity-Packages/blob/main/LICENSE.md",
+  "keywords": ["urp", "upscaling", "dlss", "fsr", "metalfx", "graphics", "settings"],
   "author": {
     "name": "Tirt",
     "url": "https://github.com/Tirtstan"
+  },
+  "dependencies": {
+    "com.unity.render-pipelines.universal": "17.7.0"
   }
 }

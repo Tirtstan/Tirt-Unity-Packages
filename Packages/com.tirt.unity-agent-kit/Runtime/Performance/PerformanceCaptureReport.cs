@@ -75,12 +75,19 @@ namespace Tirt.AgentKit.Performance
         public string Upscaler { get; set; }
     }
 
+    /// <summary>
+    /// Optional metadata describing what was running during a capture. Use <see cref="Name"/> and
+    /// <see cref="Metadata"/> for any game, or the built-in arena fields (<see cref="Map"/>, <see cref="Mode"/>,
+    /// <see cref="Bots"/>, <see cref="Seed"/>) for match-based games.
+    /// </summary>
     public sealed class PerformanceCaptureScenario
     {
+        public string Name { get; set; }
         public string Map { get; set; }
         public string Mode { get; set; }
         public int Bots { get; set; }
         public int Seed { get; set; }
+        public Dictionary<string, string> Metadata { get; set; }
     }
 
     public sealed class PerformanceFrameBudget
