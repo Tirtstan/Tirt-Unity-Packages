@@ -1,0 +1,29 @@
+{
+    "name": "tirt.render-scaling.Tests.EditMode",
+    "rootNamespace": "Tirt.RenderScaling.Tests",
+    "references": [
+        "tirt.render-scaling"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS",
+        "TIRT_RENDER_SCALING_URP"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.render-pipelines.universal",
+            "expression": "17.0.0",
+            "define": "TIRT_RENDER_SCALING_URP"
+        }
+    ],
+    "noEngineReferences": false
+}

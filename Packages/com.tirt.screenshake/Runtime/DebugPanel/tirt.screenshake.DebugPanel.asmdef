@@ -1,0 +1,30 @@
+{
+    "name": "tirt.screenshake.DebugPanel",
+    "rootNamespace": "Tirt.ScreenShake",
+    "references": [
+        "tirt.screenshake",
+        "tirt.debug-panel",
+        "UImGui"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "autoReferenced": true,
+    "defineConstraints": [
+        "TIRT_SCREENSHAKE_DEBUG_PANEL",
+        "TIRT_DEBUG_PANEL_UIMGUI"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.tirt.debug-panel",
+            "expression": "",
+            "define": "TIRT_SCREENSHAKE_DEBUG_PANEL"
+        },
+        {
+            "name": "com.psydack.uimgui",
+            "expression": "",
+            "define": "TIRT_DEBUG_PANEL_UIMGUI"
+        }
+    ],
+    "noEngineReferences": false
+}

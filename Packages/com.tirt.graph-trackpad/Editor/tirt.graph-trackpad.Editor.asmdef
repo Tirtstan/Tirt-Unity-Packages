@@ -1,0 +1,14 @@
+{
+    "name": "tirt.graph-trackpad.Editor",
+    "rootNamespace": "Tirt.GraphTrackpad",
+    "references": [],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,26 @@
+{
+  "name": "tirt.agent-kit.Tests.EditMode",
+  "rootNamespace": "Tirt.AgentKit.Tests",
+  "references": [
+    "tirt.agent-kit",
+    "tirt.agent-kit.Editor",
+    "tirt.core",
+    "UnityEngine.TestRunner",
+    "UnityEditor.TestRunner"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -1,0 +1,14 @@
+{
+  "name": "com.tirt.haptics",
+  "version": "1.0.0",
+  "displayName": "Tirt Haptics",
+  "description": "Priority-ducking dual-motor controller haptics mixer, authored curve profiles (IHapticProfile / HapticProfileAsset), multi-player route manager, and Unity Input System dual-motor rumble output.",
+  "unity": "6000.7",
+  "author": {
+    "name": "Tirt",
+    "url": "https://github.com/Tirtstan"
+  },
+  "dependencies": {
+    "com.unity.inputsystem": "6.7.0"
+  }
+}

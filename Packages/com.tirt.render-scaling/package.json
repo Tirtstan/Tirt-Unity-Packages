@@ -1,0 +1,11 @@
+{
+  "name": "com.tirt.render-scaling",
+  "version": "1.0.0",
+  "displayName": "Tirt Render Scaling",
+  "description": "Unity 6.7+ URP upscaling service (MetalFX Spatial, DLSS 4, FSR 3, FSR 4, Bilinear) with cached hardware probing, Play Mode asset restoration, and reusable video display settings helpers.",
+  "unity": "6000.7",
+  "author": {
+    "name": "Tirt",
+    "url": "https://github.com/Tirtstan"
+  }
+}

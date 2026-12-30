@@ -1,0 +1,11 @@
+{
+  "name": "com.tirt.hierarchy-tools",
+  "version": "1.0.0",
+  "displayName": "Tirt Hierarchy Tools",
+  "description": "Unity 6.7+ Hierarchy V2 enhancements: component icon filters, quick scene switcher popup, Move Component to Top, and missing-script prefab/scene validator.",
+  "unity": "6000.7",
+  "author": {
+    "name": "Tirt",
+    "url": "https://github.com/Tirtstan"
+  }
+}

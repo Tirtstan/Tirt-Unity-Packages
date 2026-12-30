@@ -1,0 +1,23 @@
+{
+    "name": "tirt.render-scaling",
+    "rootNamespace": "Tirt.RenderScaling",
+    "references": [
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "autoReferenced": true,
+    "defineConstraints": [
+        "TIRT_RENDER_SCALING_URP"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.render-pipelines.universal",
+            "expression": "17.0.0",
+            "define": "TIRT_RENDER_SCALING_URP"
+        }
+    ],
+    "noEngineReferences": false
+}

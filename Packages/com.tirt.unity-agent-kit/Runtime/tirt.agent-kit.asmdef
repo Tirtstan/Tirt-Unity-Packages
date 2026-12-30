@@ -1,0 +1,16 @@
+{
+  "name": "tirt.agent-kit",
+  "rootNamespace": "Tirt.AgentKit",
+  "references": [
+    "tirt.core"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

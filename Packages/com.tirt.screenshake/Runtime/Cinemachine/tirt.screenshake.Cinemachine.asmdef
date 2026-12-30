@@ -1,0 +1,23 @@
+{
+    "name": "tirt.screenshake.Cinemachine",
+    "rootNamespace": "Tirt.ScreenShake",
+    "references": [
+        "tirt.screenshake",
+        "Unity.Cinemachine"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "autoReferenced": true,
+    "defineConstraints": [
+        "TIRT_SCREENSHAKE_CINEMACHINE"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.cinemachine",
+            "expression": "3.0.0",
+            "define": "TIRT_SCREENSHAKE_CINEMACHINE"
+        }
+    ],
+    "noEngineReferences": false
+}

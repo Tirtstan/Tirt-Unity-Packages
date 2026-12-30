@@ -1,0 +1,11 @@
+{
+  "name": "com.tirt.core",
+  "version": "1.0.0",
+  "displayName": "Tirt Core",
+  "description": "Lean Unity 6.7+ runtime foundation: lifecycle-safe singletons, seeded deterministic random streams, color/vector extensions, object spawner base, cross-platform file browser, launch arguments, Smart Strings text formatting, and version utilities.",
+  "unity": "6000.7",
+  "author": {
+    "name": "Tirt",
+    "url": "https://github.com/Tirtstan"
+  }
+}

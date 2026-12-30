@@ -1,0 +1,18 @@
+{
+  "name": "tirt.user-reporting.Editor",
+  "rootNamespace": "Tirt.UserReporting.Editor",
+  "references": [
+    "tirt.user-reporting"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

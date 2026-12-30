@@ -1,0 +1,14 @@
+{
+  "name": "com.tirt.user-reporting",
+  "version": "1.0.0",
+  "displayName": "Tirt User Reporting",
+  "description": "In-game bug and feedback reporting backend: Discord Forum sender, disk retry outbox, crash/unclean-exit detection, console log collector, HiDPI screenshot capture, and escalating cooldowns.",
+  "unity": "6000.7",
+  "author": {
+    "name": "Tirtstan"
+  },
+  "dependencies": {
+    "com.tirt.core": "1.0.0",
+    "com.unity.nuget.newtonsoft-json": "3.2.1"
+  }
+}

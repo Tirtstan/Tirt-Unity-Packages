@@ -1,0 +1,16 @@
+{
+  "name": "tirt.user-reporting",
+  "rootNamespace": "Tirt.UserReporting",
+  "references": [
+    "tirt.core"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

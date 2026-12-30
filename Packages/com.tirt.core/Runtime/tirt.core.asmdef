@@ -1,0 +1,12 @@
+{
+    "name": "tirt.core",
+    "rootNamespace": "Tirt.Core",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

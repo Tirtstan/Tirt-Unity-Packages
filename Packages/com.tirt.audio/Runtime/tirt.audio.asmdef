@@ -1,0 +1,14 @@
+{
+    "name": "tirt.audio",
+    "rootNamespace": "Tirt.Audio",
+    "references": [
+        "tirt.core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,14 @@
+{
+  "name": "com.tirt.audio",
+  "version": "1.0.0",
+  "displayName": "Tirt Audio",
+  "description": "Composable Unity 6.7+ audio system: AudioResource-native SoundCueSO (with voice limits and retrigger cooldowns), single-loop AudioPoolService keyed by AudioMixerGroup, DSP-scheduled MusicDirector with bar-quantized transitions and beat events, and linear-to-dB AudioMixerSettings.",
+  "unity": "6000.7",
+  "author": {
+    "name": "Tirt",
+    "url": "https://github.com/Tirtstan"
+  },
+  "dependencies": {
+    "com.tirt.core": "1.0.0"
+  }
+}

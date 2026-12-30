@@ -1,0 +1,11 @@
+{
+  "name": "com.tirt.screenshake",
+  "version": "1.0.0",
+  "displayName": "Tirt Screen Shake",
+  "description": "Channel-based camera-shake mixer with local-combat ducking, overlap merging, crowd attenuation, ceiling/floor limiting, optional Cinemachine adapter, and optional Debug Panel drawer.",
+  "unity": "6000.7",
+  "author": {
+    "name": "Tirt",
+    "url": "https://github.com/Tirtstan"
+  }
+}

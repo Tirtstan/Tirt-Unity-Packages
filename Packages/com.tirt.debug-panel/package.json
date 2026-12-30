@@ -1,0 +1,15 @@
+{
+  "name": "com.tirt.debug-panel",
+  "version": "1.0.0",
+  "displayName": "Tirt Debug Panel",
+  "description": "Zero-coupling Dear ImGui (UImGui) runtime debug panel with dynamic drawer registry, DPI-safe scaling, search, categories, hotkeys, and built-in Logs, Performance, and Scene Switcher drawers.",
+  "unity": "6000.7",
+  "author": {
+    "name": "Tirt",
+    "url": "https://github.com/Tirtstan"
+  },
+  "dependencies": {
+    "com.tirt.core": "1.0.0",
+    "com.unity.inputsystem": "6.7.0"
+  }
+}

@@ -1,0 +1,29 @@
+{
+    "name": "tirt.debug-panel.Tests.EditMode",
+    "rootNamespace": "Tirt.DebugPanel.Tests",
+    "references": [
+        "tirt.debug-panel"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS",
+        "TIRT_DEBUG_PANEL_UIMGUI"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.psydack.uimgui",
+            "expression": "",
+            "define": "TIRT_DEBUG_PANEL_UIMGUI"
+        }
+    ],
+    "noEngineReferences": false
+}

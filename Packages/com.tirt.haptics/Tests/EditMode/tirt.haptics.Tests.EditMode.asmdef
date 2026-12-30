@@ -1,0 +1,22 @@
+{
+    "name": "tirt.haptics.Tests.EditMode",
+    "rootNamespace": "Tirt.Haptics.Tests",
+    "references": [
+        "tirt.haptics"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

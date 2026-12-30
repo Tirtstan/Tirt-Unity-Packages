@@ -1,0 +1,31 @@
+{
+    "name": "tirt.audio.DebugPanel",
+    "rootNamespace": "Tirt.Audio",
+    "references": [
+        "tirt.core",
+        "tirt.audio",
+        "tirt.debug-panel",
+        "UImGui"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "autoReferenced": true,
+    "defineConstraints": [
+        "TIRT_AUDIO_DEBUG_PANEL",
+        "TIRT_DEBUG_PANEL_UIMGUI"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.tirt.debug-panel",
+            "expression": "",
+            "define": "TIRT_AUDIO_DEBUG_PANEL"
+        },
+        {
+            "name": "com.psydack.uimgui",
+            "expression": "",
+            "define": "TIRT_DEBUG_PANEL_UIMGUI"
+        }
+    ],
+    "noEngineReferences": false
+}

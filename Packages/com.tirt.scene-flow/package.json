@@ -1,0 +1,14 @@
+{
+  "name": "com.tirt.scene-flow",
+  "version": "1.0.0",
+  "displayName": "Tirt Scene Flow",
+  "description": "Zero-NGO async scene transition service built on Unity 6.7 Awaitable with double-load guards, presentation versioning, pluggable transition hooks, and an unscaled-time UI Toolkit fade overlay.",
+  "unity": "6000.7",
+  "author": {
+    "name": "Tirt",
+    "url": "https://github.com/Tirtstan"
+  },
+  "dependencies": {
+    "com.tirt.core": "1.0.0"
+  }
+}

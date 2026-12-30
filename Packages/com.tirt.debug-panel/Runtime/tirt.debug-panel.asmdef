@@ -1,0 +1,26 @@
+{
+    "name": "tirt.debug-panel",
+    "rootNamespace": "Tirt.DebugPanel",
+    "references": [
+        "tirt.core",
+        "UImGui",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "TIRT_DEBUG_PANEL_UIMGUI"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.psydack.uimgui",
+            "expression": "",
+            "define": "TIRT_DEBUG_PANEL_UIMGUI"
+        }
+    ],
+    "noEngineReferences": false
+}

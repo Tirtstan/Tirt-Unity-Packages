@@ -1,0 +1,14 @@
+{
+    "name": "tirt.scene-flow",
+    "rootNamespace": "Tirt.SceneFlow",
+    "references": [
+        "tirt.core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
