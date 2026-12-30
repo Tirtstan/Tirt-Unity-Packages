@@ -2,7 +2,7 @@
   "name": "com.tirt.user-reporting",
   "version": "1.0.1",
   "displayName": "Tirt User Reporting",
-  "description": "In-game bug and feedback reporting backend that posts screenshots, console logs, and crash summaries to a Discord Forum — with offline disk retries, spam cooldowns, and separate Editor dev-forum routing.",
+  "description": "In-game bug and feedback reporting backend that posts screenshots, console logs, and crash summaries to a Discord Forum, with offline disk retries, spam cooldowns, and separate Editor dev-forum routing.",
   "unity": "6000.7",
   "documentationUrl": "https://github.com/Tirtstan/Tirt-Unity-Packages/blob/main/Packages/com.tirt.user-reporting/README.md",
   "licensesUrl": "https://github.com/Tirtstan/Tirt-Unity-Packages/blob/main/LICENSE.md",

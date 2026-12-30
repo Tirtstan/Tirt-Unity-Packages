@@ -1,6 +1,6 @@
 # Tirt User Reporting (`com.tirt.user-reporting`)
 
-An in-game bug and feedback reporting backend that posts player reports — complete with screenshots, console logs, system info, and crash/unclean-exit summaries — straight to a Discord Forum channel.
+An in-game bug and feedback reporting backend that posts player reports (complete with screenshots, console logs, system info, and crash/unclean-exit summaries) straight to a Discord Forum channel.
 
 ## Why Use It
 

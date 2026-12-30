@@ -4,7 +4,7 @@ A priority-based dual-motor controller rumble mixer with reusable curve assets, 
 
 ## Why Use It
 
-Calling Unity's `Gamepad.SetMotorSpeeds()` directly from multiple scripts causes every new rumble to clobber the last one — or get stuck vibrating forever if a script stops early. `Tirt.Haptics` handles the mixing for you:
+Calling Unity's `Gamepad.SetMotorSpeeds()` directly from multiple scripts causes every new rumble to clobber the last one, or get stuck vibrating forever if a script stops early. `Tirt.Haptics` handles the mixing for you:
 
 - **Reusable rumble assets:** Author low- and high-frequency curves in **Create › Tirt › Haptics › Haptic Profile** (or implement `IHapticProfile` in code).
 - **Priority ducking & continuous effects:** Heavy impacts duck subtle background rumbles, and continuous holds (like charging an attack) can update intensity live via a `HapticHandle`.

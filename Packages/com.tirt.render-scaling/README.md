@@ -5,7 +5,7 @@ A graphics-settings backend for Unity 6.7+ URP upscalers (MetalFX Spatial, DLSS 
 ## Why Use It
 
 - **One clean API across GPU vendors:** Pick a `RenderUpscaler` (`Off`, `Bilinear`, `MetalFxSpatial`, `Fsr3`, `Fsr4`, `Dlss`) and a player-friendly `RenderScalingPreset` (`Quality`, `Balanced`, `Performance`).
-- **Safe hardware probing:** Queries supported upscalers once per process and caches the result — avoiding NVIDIA NGX re-initialization that can invalidate live DLSS frames.
+- **Safe hardware probing:** Queries supported upscalers once per process and caches the result, avoiding NVIDIA NGX re-initialization that can invalidate live DLSS frames.
 - **No dirty URP assets in Git:** `CaptureAuthoredState` / `RestoreAuthoredState` snapshots your URP asset before entering runtime changes and restores it cleanly when exiting Play Mode.
 - **Display utilities included:** `VideoDisplayUtility` helps enumerate filtered resolutions, refresh rates, and fullscreen modes for your Video Options menu.
 

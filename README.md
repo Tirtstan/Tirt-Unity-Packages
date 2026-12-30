@@ -7,7 +7,7 @@
   <a href="LICENSE.md"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-lightgrey"></a>
 </p>
 
-This repository is a pick-and-choose UPM monorepo — **you do not need to install everything.** Grab only the packages that solve a real pain point in your project, and leave the rest out.
+This repository is a pick-and-choose UPM monorepo: **you do not need to install everything.** Grab only the packages that solve a real pain point in your project, and leave the rest out.
 
 ---
 
@@ -66,12 +66,12 @@ This repository is a pick-and-choose UPM monorepo — **you do not need to insta
 
 - **[User Reporting](Packages/com.tirt.user-reporting/README.md)** (`com.tirt.user-reporting`) · *needs `com.tirt.core` + Newtonsoft JSON*
   - **What it is:** An in-game bug & feedback backend that captures screenshots, console logs, system info, and crash/unclean-exit summaries and posts them straight to a Discord Forum channel.
-  - **Why use it:** Gives playtesters a reliable in-game bug button — complete with offline disk retry if a post fails, anti-spam cooldowns, and a separate git-ignored Editor dev webhook so test reports never spam your live server.
+  - **Why use it:** Gives playtesters a reliable in-game bug button, complete with offline disk retry if a post fails, anti-spam cooldowns, and a separate git-ignored Editor dev webhook so test reports never spam your live server.
   - **Skip it if:** You already use Unity Cloud Diagnostics, Backtrace, Sentry, or another crash/feedback portal.
 
 - **[SteamPipe & Build Utilities](Packages/com.tirt.steampipe/README.md)** (`com.tirt.steampipe`) · *Editor only, needs `com.tirt.core`*
   - **What it is:** Editor utilities for uploading builds to Steam via SteamCMD, cleaning out `DoNotShip` folders before upload, stamping build versions safely, and working with Unity 6.7 Build Profiles.
-  - **Why use it:** Replaces brittle hand-edited `.vdf` scripts and manual SteamCMD terminal commands with repeatable, logged Editor uploads — without ever storing your Steam credentials inside the project.
+  - **Why use it:** Replaces brittle hand-edited `.vdf` scripts and manual SteamCMD terminal commands with repeatable, logged Editor uploads without ever storing your Steam credentials inside the project.
   - **Skip it if:** You aren't shipping on Steam or already automate uploads purely in CI.
 
 - **[Unity Agent Kit](Packages/com.tirt.unity-agent-kit/README.md)** (`com.tirt.unity-agent-kit`) · *needs `com.tirt.core` + Newtonsoft JSON*
@@ -82,7 +82,7 @@ This repository is a pick-and-choose UPM monorepo — **you do not need to insta
 ### Shared Foundation
 
 - **[Core](Packages/com.tirt.core/README.md)** (`com.tirt.core`)
-  - **What it is:** A small dependency-free set of everyday runtime helpers shared by several packages above — domain-reload-safe singletons, deterministic seeded random streams, launch-argument parsing, Smart Strings plural formatting, and cross-platform file pickers.
+  - **What it is:** A small dependency-free set of everyday runtime helpers shared by several packages above: domain-reload-safe singletons, deterministic seeded random streams, launch-argument parsing, Smart Strings plural formatting, and cross-platform file pickers.
   - **Why use it:** Install it whenever another package lists `com.tirt.core` as a dependency, or on its own if you want lightweight runtime utilities without a giant kitchen-sink framework.
 
 ---
@@ -111,12 +111,12 @@ Or via **Window › Package Manager › + › Install package from git URL…** 
 
 Larger standalone frameworks live in their own repositories:
 
-- **[Sentinal](https://github.com/Tirtstan/Sentinal)** — Layered menus, Back routing, focus memory, action-map switching, and local-multiplayer UI for UI Toolkit and uGUI.
-- **[Input-Hints](https://github.com/Tirtstan/Input-Hints)** — Dynamic device-aware button and key prompts for UI Toolkit and uGUI.
-- **[UIToolkit-MVVM](https://github.com/Tirtstan/UIToolkit-MVVM)** — Minimal Unity 6.7+ `Unity.Properties` ViewModel & presenter helpers for UI Toolkit.
-- **[Compass](https://github.com/Tirtstan/Compass)** — Directional stick and D-pad focus navigation for uGUI.
-- **[Alchemy-NGO](https://github.com/Tirtstan/Alchemy-NGO)** — Alchemy Inspector support for Netcode for GameObjects.
-- **[LitMotion-Flexalon](https://github.com/Tirtstan/LitMotion-Flexalon)** — LitMotion animation adapters for Flexalon layouts.
+- **[Sentinal](https://github.com/Tirtstan/Sentinal):** Layered menus, Back routing, focus memory, action-map switching, and local-multiplayer UI for UI Toolkit and uGUI.
+- **[Input-Hints](https://github.com/Tirtstan/Input-Hints):** Dynamic device-aware button and key prompts for UI Toolkit and uGUI.
+- **[UIToolkit-MVVM](https://github.com/Tirtstan/UIToolkit-MVVM):** Minimal Unity 6.7+ `Unity.Properties` ViewModel & presenter helpers for UI Toolkit.
+- **[Compass](https://github.com/Tirtstan/Compass):** Directional stick and D-pad focus navigation for uGUI.
+- **[Alchemy-NGO](https://github.com/Tirtstan/Alchemy-NGO):** Alchemy Inspector support for Netcode for GameObjects.
+- **[LitMotion-Flexalon](https://github.com/Tirtstan/LitMotion-Flexalon):** LitMotion animation adapters for Flexalon layouts.
 
 ## License
 

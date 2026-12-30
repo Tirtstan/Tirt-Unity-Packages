@@ -1,6 +1,6 @@
 # Tirt Core (`com.tirt.core`)
 
-A small set of everyday Unity 6.7+ runtime utilities shared across several `Tirt-Unity-Packages` modules — with no third-party dependencies.
+A small set of everyday Unity 6.7+ runtime utilities shared across several `Tirt-Unity-Packages` modules, with no third-party dependencies.
 
 ## Why Use It
 

@@ -5,7 +5,7 @@ Repeatable performance capture reports, mechanical project-contract validation, 
 ## Why Use It
 
 - **Compare performance across commits:** `PerformanceCaptureSession` records frame timings, percentiles (P50/P95/P99/Max), hitch counts, worst frames, per-second timelines, and optional `.raw` profiler captures into a clean structured JSON report.
-- **Catch regressions mechanically:** `ProjectContractValidator` checks your codebase and loaded scenes for broken contracts — missing scripts, `AudioSource`s without an `AudioMixerGroup`, debug-only objects accidentally left in release scenes, legacy RPC attributes, or silent `AddComponent`/`CreateInstance` fallbacks.
+- **Catch regressions mechanically:** `ProjectContractValidator` checks your codebase and loaded scenes for broken contracts, including missing scripts, `AudioSource`s without an `AudioMixerGroup`, debug-only objects accidentally left in release scenes, legacy RPC attributes, or silent `AddComponent`/`CreateInstance` fallbacks.
 - **Scene & prefab auditing:** `AgentPrefabAuditUtility` produces structured inventories of prefabs and scenes with an extensibility hook for custom scene categorization.
 
 **Skip it if:** You only inspect performance manually in the Unity Profiler window and don't run automated project contract checks.

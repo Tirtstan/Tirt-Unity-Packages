@@ -4,7 +4,7 @@ A toggleable in-game developer debug overlay powered by Dear ImGui (`uimgui`), w
 
 ## Why Use It
 
-- **Add dev tools in minutes:** Implement `IDebugDrawer` on any MonoBehaviour or plain C# class and it shows up as a searchable tab — no temporary Unity UI prefabs required.
+- **Add dev tools in minutes:** Implement `IDebugDrawer` on any MonoBehaviour or plain C# class and it shows up as a searchable tab, with no temporary Unity UI prefabs required.
 - **Useful out of the box:** Ships with **Logs** (thread-safe console buffer with filtering), **Performance** (FPS & memory), and **Scenes** (quick scene switcher).
 - **HiDPI-safe:** Scales cleanly across Retina/4K/1080p screens without triggering ImGui 1.92 font-atlas thrashing, and remembers your preferred scale and last tab.
 

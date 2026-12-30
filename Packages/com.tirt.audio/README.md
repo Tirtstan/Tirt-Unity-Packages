@@ -1,6 +1,6 @@
 # Tirt Audio (`com.tirt.audio`)
 
-A composable Unity 6.7+ audio toolkit built around native `AudioResource` cues, pooled `AudioSource` playback, beat-synced music transitions, and clean mixer slider helpers — without needing FMOD or Wwise.
+A composable Unity 6.7+ audio toolkit built around native `AudioResource` cues, pooled `AudioSource` playback, beat-synced music transitions, and clean mixer slider helpers without needing FMOD or Wwise.
 
 ## Why Use It
 
