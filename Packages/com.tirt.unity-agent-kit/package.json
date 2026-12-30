@@ -5,7 +5,8 @@
   "description": "Reusable runtime performance capture, mechanical project contract validation, prefab/scene auditing, and JSON helpers for AI-assisted Unity 6.7 development.",
   "unity": "6000.7",
   "author": {
-    "name": "Tirtstan"
+    "name": "Tirt",
+    "url": "https://github.com/Tirtstan"
   },
   "dependencies": {
     "com.tirt.core": "1.0.0",

@@ -5,7 +5,8 @@
   "description": "In-game bug and feedback reporting backend: Discord Forum sender, disk retry outbox, crash/unclean-exit detection, console log collector, HiDPI screenshot capture, and escalating cooldowns.",
   "unity": "6000.7",
   "author": {
-    "name": "Tirtstan"
+    "name": "Tirt",
+    "url": "https://github.com/Tirtstan"
   },
   "dependencies": {
     "com.tirt.core": "1.0.0",
